@@ -1,0 +1,8 @@
+{
+  "name": "rent-notice-processor",
+  "version": "1.0.0",
+  "description": "租赁缴费通知单整理工具",
+  "dependencies": {
+    "@vercel/kv": "^1.0.1"
+  }
+}
